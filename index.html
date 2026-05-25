@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>베트남 중남부 종단 여행 가이드 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F7F3EE;
+    --warm-white: #FDFAF6;
+    --ink: #1A1714;
+    --ink-light: #4A4540;
+    --ink-muted: #8A8480;
+    --accent-gold: #B8945A;
+    --accent-rust: #C2573A;
+    --accent-teal: #3A7D74;
+    --accent-purple: #6B5B8A;
+    --accent-coral: #D4795F;
+    --accent-amber: #C49A3C;
+    --city-nhatrang: #2B8A6E;
+    --city-dalat: #6B5B8A;
+    --city-quynhon: #C2573A;
+    --city-hoian: #B8945A;
+    --city-danang: #2E6FA8;
+    --city-hue: #B54B7A;
+    --border: rgba(26,23,20,0.1);
+    --border-strong: rgba(26,23,20,0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 72px 40px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: 
+      repeating-linear-gradient(45deg, transparent, transparent 60px, rgba(184,148,90,0.04) 60px, rgba(184,148,90,0.04) 61px),
+      repeating-linear-gradient(-45deg, transparent, transparent 60px, rgba(184,148,90,0.04) 60px, rgba(184,148,90,0.04) 61px);
+  }
+  .hero-inner { max-width: 900px; margin: 0 auto; position: relative; }
+  .hero-eyebrow {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 16px;
+  }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+  .hero-title em { font-style: italic; color: var(--accent-gold); }
+  .hero-subtitle {
+    font-size: 15px;
+    color: rgba(247,243,238,0.65);
+    margin-bottom: 36px;
+    font-weight: 300;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hero-stat {
+    border-left: 2px solid var(--accent-gold);
+    padding-left: 14px;
+  }
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--accent-gold);
+    line-height: 1;
+    margin-bottom: 3px;
+  }
+  .hero-stat-label { font-size: 11px; color: rgba(247,243,238,0.5); letter-spacing: 1px; }
+
+  /* ── Nav ── */
+  .nav {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0 40px;
+  }
+  .nav-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .nav-btn {
+    padding: 14px 20px;
+    font-size: 13px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    color: var(--ink-muted);
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .nav-btn:hover { color: var(--ink); }
+  .nav-btn.active { color: var(--ink); border-bottom-color: var(--accent-gold); font-weight: 500; }
+
+  /* ── Main ── */
+  .main { max-width: 900px; margin: 0 auto; padding: 48px 40px; }
+
+  /* ── Section title ── */
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .section-title-num {
+    font-size: 13px;
+    font-weight: 300;
+    color: var(--accent-gold);
+    letter-spacing: 2px;
+  }
+  .section-desc {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* ── Timeline/Itinerary ── */
+  .tab-section { display: none; }
+  .tab-section.active { display: block; }
+
+  /* ── Overview timeline ── */
+  .timeline { position: relative; padding-left: 24px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px; top: 8px; bottom: 8px;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--accent-gold), transparent);
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 24px;
+    padding: 20px 24px;
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    transition: border-color 0.2s;
+  }
+  .tl-item:hover { border-color: var(--border-strong); }
+  .tl-dot {
+    position: absolute;
+    left: -30px;
+    top: 26px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid var(--cream);
+    box-shadow: 0 0 0 1px currentColor;
+  }
+  .tl-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tl-city {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .tl-dates { font-size: 12px; color: var(--ink-muted); letter-spacing: 0.5px; }
+  .tl-nights-badge {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+  }
+  .tl-hotels { display: flex; flex-direction: column; gap: 6px; }
+  .tl-hotel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--ink-light);
+  }
+  .tl-hotel-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; opacity: 0.5; }
+  .tl-hotel-name { flex: 1; }
+  .tl-hotel-period { font-size: 11px; color: var(--ink-muted); }
+
+  /* city colors */
+  .c-nt { color: var(--city-nhatrang); }
+  .c-dl { color: var(--city-dalat); }
+  .c-qn { color: var(--city-quynhon); }
+  .c-ha { color: var(--city-hoian); }
+  .c-dn { color: var(--city-danang); }
+  .c-hu { color: var(--city-hue); }
+  .bg-nt { background: var(--city-nhatrang); }
+  .bg-dl { background: var(--city-dalat); }
+  .bg-qn { background: var(--city-quynhon); }
+  .bg-ha { background: var(--city-hoian); }
+  .bg-dn { background: var(--city-danang); }
+  .bg-hu { background: var(--city-hue); }
+  .badge-nt { background: #E8F5F0; color: #1A6B53; }
+  .badge-dl { background: #EEEDF8; color: #4A3D6A; }
+  .badge-qn { background: #F9EDE9; color: #922F1C; }
+  .badge-ha { background: #F8F2E8; color: #8A6520; }
+  .badge-dn { background: #E6F0F8; color: #1A4F7A; }
+  .badge-hu { background: #F9EBF2; color: #8A2A54; }
+
+  /* ── Transport section ── */
+  .transport-list { display: flex; flex-direction: column; gap: 16px; }
+  .transport-item {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .transport-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(26,23,20,0.02);
+  }
+  .transport-route {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+  }
+  .transport-city-from, .transport-city-to {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 400;
+  }
+  .transport-arrow {
+    font-size: 13px;
+    color: var(--ink-muted);
+    padding: 0 4px;
+  }
+  .transport-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+  .transport-time {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .transport-body { padding: 16px 22px; }
+  .transport-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .transport-opt {
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    background: var(--cream);
+  }
+  .transport-opt-name {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .transport-opt-icon { font-size: 16px; }
+  .transport-opt-detail { font-size: 12px; color: var(--ink-muted); line-height: 1.5; }
+  .transport-rec {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: #FEF9F0;
+    border: 1px solid rgba(184,148,90,0.25);
+    border-radius: 2px;
+    font-size: 12px;
+    color: #7A5C20;
+    line-height: 1.6;
+  }
+  .transport-rec strong { font-weight: 500; }
+
+  /* ── City activities ── */
+  .city-section-outer { margin-bottom: 40px; }
+  .city-section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 24px;
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-bottom: none;
+    cursor: pointer;
+    user-select: none;
+  }
+  .city-section-header:hover { background: rgba(247,243,238,0.6); }
+  .city-section-stripe {
+    width: 4px;
+    height: 40px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .city-section-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    flex: 1;
+  }
+  .city-section-period { font-size: 12px; color: var(--ink-muted); }
+  .city-section-chevron {
+    font-size: 11px;
+    color: var(--ink-muted);
+    transition: transform 0.25s;
+  }
+  .city-section-chevron.open { transform: rotate(180deg); }
+  .city-section-body {
+    border: 1px solid var(--border);
+    border-top: none;
+    padding: 24px;
+    display: none;
+  }
+  .city-section-body.open { display: block; }
+  .activity-cats { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 18px; }
+  .cat-pill {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+  .cat-history { background: #EDE8F5; color: #4A3D6A; }
+  .cat-nature { background: #E5F3EE; color: #1A6B53; }
+  .cat-cafe { background: #F8F2E8; color: #8A6520; }
+  .cat-food { background: #F9EDE9; color: #922F1C; }
+  .cat-culture { background: #E8EFF8; color: #1A4F7A; }
+  .activity-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .activity-card {
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    background: var(--cream);
+    transition: border-color 0.2s;
+  }
+  .activity-card:hover { border-color: var(--border-strong); }
+  .activity-name {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: var(--ink);
+  }
+  .activity-desc {
+    font-size: 12px;
+    color: var(--ink-muted);
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  .activity-tag {
+    display: inline-block;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-weight: 500;
+  }
+  .city-tip {
+    padding: 12px 16px;
+    background: #FEFBF4;
+    border: 1px solid rgba(184,148,90,0.3);
+    font-size: 12px;
+    color: #6A5020;
+    line-height: 1.7;
+  }
+
+  /* ── Health notice ── */
+  .health-notice {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent-teal);
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    color: var(--ink-light);
+    line-height: 1.7;
+  }
+  .health-notice strong { color: var(--accent-teal); font-weight: 500; }
+
+  /* ── Footer ── */
+  .footer {
+    background: var(--ink);
+    color: rgba(247,243,238,0.4);
+    text-align: center;
+    padding: 32px 40px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 48px 20px 40px; }
+    .main { padding: 32px 20px; }
+    .nav { padding: 0 16px; }
+    .hero-stats { gap: 20px; }
+    .transport-options { grid-template-columns: 1fr; }
+    .activity-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Vietnam Travel Guide 2026</div>
+    <h1 class="hero-title">베트남 중남부<br><em>종단 여행</em></h1>
+    <div class="hero-subtitle">나트랑 · 달랏 · 퀴논 · 호이안 · 다낭 · 후에</div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">43</div>
+        <div class="hero-stat-label">총 일수</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">6</div>
+        <div class="hero-stat-label">방문 도시</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">12</div>
+        <div class="hero-stat-label">숙소</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">6/30</div>
+        <div class="hero-stat-label">출발일</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">8/11</div>
+        <div class="hero-stat-label">귀국일</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showTab('itinerary', this)">📋 전체 일정</button>
+    <button class="nav-btn" onclick="showTab('activities', this)">🗺 도시별 추천</button>
+    <button class="nav-btn" onclick="showTab('transport', this)">🚌 도시 간 이동</button>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- ── TAB 1: 전체 일정 ── -->
+  <section id="tab-itinerary" class="tab-section active">
+    <h2 class="section-title"><span class="section-title-num">01</span>전체 일정</h2>
+    <p class="section-desc">43일간의 베트남 중남부 종단 여행 일정표 · 숙소 정보 포함</p>
+
+    <div class="timeline">
+
+      <!-- 나트랑 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-nt" style="color:var(--city-nhatrang)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-nt">나트랑</div>
+            <div class="tl-dates">2026. 06. 30 – 07. 04</div>
+          </div>
+          <span class="tl-nights-badge badge-nt">4박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-nt"></div>
+            <div class="tl-hotel-name">시사이드 부티크 호텔 나트랑 비치</div>
+            <div class="tl-hotel-period">6/30 – 7/4</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 달랏 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-dl" style="color:var(--city-dalat)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-dl">달랏</div>
+            <div class="tl-dates">2026. 07. 04 – 07. 14</div>
+          </div>
+          <span class="tl-nights-badge badge-dl">10박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dl"></div>
+            <div class="tl-hotel-name">Brick House Dalat Hotel</div>
+            <div class="tl-hotel-period">7/4 – 7/7 · 3박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dl"></div>
+            <div class="tl-hotel-name">더 미스트 부티크 달랏 호텔</div>
+            <div class="tl-hotel-period">7/7 – 7/10 · 3박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dl"></div>
+            <div class="tl-hotel-name">NIA 호텔</div>
+            <div class="tl-hotel-period">7/10 – 7/12 · 2박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dl"></div>
+            <div class="tl-hotel-name">Dalat Palace Heritage Hotel</div>
+            <div class="tl-hotel-period">7/12 – 7/14 · 2박</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 퀴논 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-qn" style="color:var(--city-quynhon)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-qn">퀴논 (빈딘)</div>
+            <div class="tl-dates">2026. 07. 14 – 07. 19</div>
+          </div>
+          <span class="tl-nights-badge badge-qn">5박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-qn"></div>
+            <div class="tl-hotel-name">Sala Quy Nhon Beach Hotel</div>
+            <div class="tl-hotel-period">7/14 – 7/19 · 5박</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 호이안 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-ha" style="color:var(--city-hoian)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-ha">호이안</div>
+            <div class="tl-dates">2026. 07. 19 – 07. 26</div>
+          </div>
+          <span class="tl-nights-badge badge-ha">7박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-ha"></div>
+            <div class="tl-hotel-name">Silk River Hoi An Retreat</div>
+            <div class="tl-hotel-period">7/19 – 7/23 · 4박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-ha"></div>
+            <div class="tl-hotel-name">Grand Sunrise Palace Hoi An</div>
+            <div class="tl-hotel-period">7/23 – 7/26 · 3박</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 다낭 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-dn" style="color:var(--city-danang)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-dn">다낭</div>
+            <div class="tl-dates">2026. 07. 26 – 08. 05</div>
+          </div>
+          <span class="tl-nights-badge badge-dn">10박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dn"></div>
+            <div class="tl-hotel-name">Crowne Plaza Danang City Centre By IHG</div>
+            <div class="tl-hotel-period">7/26 – 7/31 · 5박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-dn"></div>
+            <div class="tl-hotel-name">Radisson</div>
+            <div class="tl-hotel-period">7/31 – 8/5 · 5박</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 후에 -->
+      <div class="tl-item">
+        <div class="tl-dot bg-hu" style="color:var(--city-hue)"></div>
+        <div class="tl-header">
+          <div>
+            <div class="tl-city c-hu">후에</div>
+            <div class="tl-dates">2026. 08. 05 – 08. 11</div>
+          </div>
+          <span class="tl-nights-badge badge-hu">6박</span>
+        </div>
+        <div class="tl-hotels">
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-hu"></div>
+            <div class="tl-hotel-name">Thanh Lich Royal Boutique Hotel</div>
+            <div class="tl-hotel-period">8/5 – 8/8 · 3박</div>
+          </div>
+          <div class="tl-hotel">
+            <div class="tl-hotel-dot bg-hu"></div>
+            <div class="tl-hotel-name">Indochine Palace Hotel</div>
+            <div class="tl-hotel-period">8/8 – 8/11 · 3박</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── TAB 2: 도시별 추천 ── -->
+  <section id="tab-activities" class="tab-section">
+    <h2 class="section-title"><span class="section-title-num">02</span>도시별 추천</h2>
+    <p class="section-desc">역사 · 자연 · 카페 · 맛집 · 문화 — 디스크 · 이석증을 고려한 편안한 여행 코스</p>
+
+    <div class="health-notice">
+      <strong>건강 주의사항</strong> — 디스크·이석증을 고려하여 격렬한 이동, 장시간 걷기, 진동이 큰 이동수단, 급격한 시선 변화가 수반되는 액티비티는 모두 제외했습니다. 각 도시에서 하루 한두 곳 이상은 무리하지 마시고, 충분히 쉬어 가세요.
+    </div>
+
+    <!-- 나트랑 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-nt"></div>
+        <div class="city-section-name c-nt">나트랑</div>
+        <div class="city-section-period">6/30 – 7/4 · 4박</div>
+        <div class="city-section-chevron open">▼</div>
+      </div>
+      <div class="city-section-body open">
+        <div class="activity-cats">
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-nature">자연</span>
+          <span class="cat-pill cat-food">맛집</span>
+          <span class="cat-pill cat-cafe">카페</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">포나가르 사원</div>
+            <div class="activity-desc">7~12세기 참파 왕국 유적. 계단 수가 적고 경사가 완만해 천천히 오를 수 있어요.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">롱선 사원</div>
+            <div class="activity-desc">거대한 흰 불상으로 유명한 사원. 경내 평지 산책 위주, 분위기가 평화롭습니다.</div>
+            <span class="activity-tag cat-history">역사 · 문화</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">나트랑 대성당</div>
+            <div class="activity-desc">프랑스 식민지 시대 고딕 성당. 시내 중심부에 있어 접근이 쉽고 외관만으로도 아름다워요.</div>
+            <span class="activity-tag cat-culture">문화</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">해변 산책 & 야시장</div>
+            <div class="activity-desc">나트랑 해변 산책로를 따라 저녁 야시장에서 쌀국수·반미·열대 과일을 여유롭게 즐겨요.</div>
+            <span class="activity-tag cat-food">맛집 · 산책</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">더블샷 커피</div>
+            <div class="activity-desc">나트랑 현지인 사랑받는 스페셜티 카페. 코코넛 커피와 에그커피가 인기입니다.</div>
+            <span class="activity-tag cat-cafe">카페</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">분짜까 (어묵쌀국수)</div>
+            <div class="activity-desc">나트랑 향토 음식. 쫄깃한 오징어 어묵이 들어간 로컬 쌀국수로 저렴하게 즐길 수 있어요.</div>
+            <span class="activity-tag cat-food">향토음식</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 나트랑은 해변 도시라 바다 전망 카페에서 반나절 보내기 좋아요. 무리하게 돌아다니기보다 호텔 수영장과 해변을 활용한 휴양 위주로 계획하는 게 컨디션 관리에 유리합니다.</div>
+      </div>
+    </div>
+
+    <!-- 달랏 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-dl"></div>
+        <div class="city-section-name c-dl">달랏</div>
+        <div class="city-section-period">7/4 – 7/14 · 10박</div>
+        <div class="city-section-chevron">▼</div>
+      </div>
+      <div class="city-section-body">
+        <div class="activity-cats">
+          <span class="cat-pill cat-nature">자연</span>
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-culture">문화</span>
+          <span class="cat-pill cat-cafe">카페</span>
+          <span class="cat-pill cat-food">맛집</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">쑤언흐엉 호수 산책</div>
+            <div class="activity-desc">달랏 시내 중심의 7km 인공 호수. 소나무 숲과 어우러진 유럽 분위기의 호숫가 산책.</div>
+            <span class="activity-tag cat-nature">자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">바오다이 여름 궁전</div>
+            <div class="activity-desc">베트남 마지막 황제의 아르데코 양식 여름 별궁. 평지에 위치해 무리없이 둘러볼 수 있어요.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">달랏 기차역</div>
+            <div class="activity-desc">1932년 프랑스가 지은 100년 역사의 기차역. 복원된 증기 열차가 포토스팟으로 인기.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">달랏 대성당 (핑크 성당)</div>
+            <div class="activity-desc">베트남에서 가장 아름다운 핑크 성당. 현지인 웨딩 촬영 명소로도 유명합니다.</div>
+            <span class="activity-tag cat-culture">문화</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">크레이지 하우스</div>
+            <div class="activity-desc">가우디 스타일의 독특한 건축물. 좁은 통로 일부가 있으니 외관과 1층 위주 관람 권장.</div>
+            <span class="activity-tag cat-culture">건축</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">메린 커피 농장</div>
+            <div class="activity-desc">달랏 원두를 직접 맛볼 수 있는 커피 농장 카페. 광활한 농장 전망과 함께 커피 한 잔.</div>
+            <span class="activity-tag cat-cafe">카페 · 농장</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">달랏 야시장</div>
+            <div class="activity-desc">딸기·아보카도·아티초크차 등 고원 특산물이 가득. 선선한 저녁 날씨에 구경하기 좋아요.</div>
+            <span class="activity-tag cat-food">시장 · 먹거리</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">프렌치 쿼터 빌라 거리</div>
+            <div class="activity-desc">프랑스 식민지 시대 건축물이 소나무 숲 사이에 늘어선 거리. 유럽풍 정취 산책.</div>
+            <span class="activity-tag cat-culture">문화 산책</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 달랏은 해발 1,500m 고원으로 연중 서늘해 이동 자체가 쾌적합니다. 10박으로 넉넉하니 하루에 한두 곳씩만 보고 카페와 시장에서 시간 보내는 여유로운 일정을 추천합니다.</div>
+      </div>
+    </div>
+
+    <!-- 퀴논 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-qn"></div>
+        <div class="city-section-name c-qn">퀴논 (빈딘)</div>
+        <div class="city-section-period">7/14 – 7/19 · 5박</div>
+        <div class="city-section-chevron">▼</div>
+      </div>
+      <div class="city-section-body">
+        <div class="activity-cats">
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-nature">자연</span>
+          <span class="cat-pill cat-cafe">카페</span>
+          <span class="cat-pill cat-food">맛집</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">탑 도이 참파 유적</div>
+            <div class="activity-desc">12~13세기 참파 왕국 쌍탑 유적. 평지에 우뚝 선 탑으로 주변 산책과 함께 여유롭게.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">빈딘성 박물관</div>
+            <div class="activity-desc">참파 왕국 유물부터 베트남 전쟁 기록까지. 실내 관람 위주라 이동 부담이 없어요.</div>
+            <span class="activity-tag cat-history">역사 · 박물관</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">퀴논 해변 산책</div>
+            <div class="activity-desc">관광지화가 덜 된 조용하고 깨끗한 해변. 이른 아침이나 저녁에 가볍게 걷기 좋습니다.</div>
+            <span class="activity-tag cat-nature">자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">덴 커피</div>
+            <div class="activity-desc">지역 장애인 자립을 돕는 비영리 카페. 세련된 분위기에 현지 공예품도 구경할 수 있어요.</div>
+            <span class="activity-tag cat-cafe">카페</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">반 이트 참파 사원</div>
+            <div class="activity-desc">퀴논 외곽의 또 다른 참파 유적. 관광객이 적어 여유롭게 감상 가능.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">로컬 바인쎄오</div>
+            <div class="activity-desc">신선한 해산물이 풍부한 항구 도시 특성을 살린 베트남식 부침개 로컬 음식 탐방.</div>
+            <span class="activity-tag cat-food">향토음식</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 퀴논은 대형 관광지화가 덜 된 조용한 도시예요. 붐비지 않아 디스크 환자에게 특히 편안한 여행지입니다. 느긋하게 호텔에서 쉬면서 하루 한 곳 정도 방문하는 페이스가 이상적이에요.</div>
+      </div>
+    </div>
+
+    <!-- 호이안 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-ha"></div>
+        <div class="city-section-name c-ha">호이안</div>
+        <div class="city-section-period">7/19 – 7/26 · 7박</div>
+        <div class="city-section-chevron">▼</div>
+      </div>
+      <div class="city-section-body">
+        <div class="activity-cats">
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-culture">문화</span>
+          <span class="cat-pill cat-cafe">카페</span>
+          <span class="cat-pill cat-food">맛집</span>
+          <span class="cat-pill cat-nature">자연</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">올드타운 낮 산책</div>
+            <div class="activity-desc">유네스코 세계문화유산. 차량 통제 구역이라 평지를 천천히 걷기만 해도 충분해요.</div>
+            <span class="activity-tag cat-history">역사 산책</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">올드타운 야경</div>
+            <div class="activity-desc">밤이 되면 오색 풍등으로 몽환적인 분위기. 루프탑 카페에서 야경 감상 강추.</div>
+            <span class="activity-tag cat-culture">야경</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">내원교 & 회관</div>
+            <div class="activity-desc">400년 역사의 일본인 교각과 중국 화교 회관들. 올드타운 입장권으로 여러 곳 관람.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">호이안 로스터리</div>
+            <div class="activity-desc">호이안 대표 카페. 에그커피가 유명하고 세련된 인테리어로 쉬어가기 좋아요.</div>
+            <span class="activity-tag cat-cafe">카페</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">논밭뷰 카페 (로가츄 팜)</div>
+            <div class="activity-desc">올드타운 외곽 논밭 전망 카페. 그랩 타고 이동, 쌀 요거트와 커피가 특별해요.</div>
+            <span class="activity-tag cat-cafe">카페 · 자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">반미 · 까오러우 · 화이트 로즈</div>
+            <div class="activity-desc">호이안 3대 향토음식. 까오러우는 호이안에서만 맛볼 수 있는 독특한 쌀국수예요.</div>
+            <span class="activity-tag cat-food">향토음식</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">안방 해변</div>
+            <div class="activity-desc">올드타운에서 4km 거리의 조용한 해변. 해변 카페에서 바다 바라보기 좋아요.</div>
+            <span class="activity-tag cat-nature">자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">아오자이 & 전통공예</div>
+            <div class="activity-desc">골목 갤러리와 수공예 소품샵 구경. 맞춤 아오자이 제작 체험도 앉아서 할 수 있어요.</div>
+            <span class="activity-tag cat-culture">문화</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 올드타운은 자동차가 통제되어 보행 환경이 매우 쾌적합니다. 낮에는 햇볕이 강하니 이른 아침이나 저녁 시간대 산책을 추천해요. 이석증이 있으시다면 루프탑 카페 올라갈 때 천천히 이동하세요.</div>
+      </div>
+    </div>
+
+    <!-- 다낭 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-dn"></div>
+        <div class="city-section-name c-dn">다낭</div>
+        <div class="city-section-period">7/26 – 8/5 · 10박</div>
+        <div class="city-section-chevron">▼</div>
+      </div>
+      <div class="city-section-body">
+        <div class="activity-cats">
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-nature">자연</span>
+          <span class="cat-pill cat-culture">문화</span>
+          <span class="cat-pill cat-cafe">카페</span>
+          <span class="cat-pill cat-food">맛집</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">참 박물관</div>
+            <div class="activity-desc">세계 최대 참파 왕국 유물 소장 박물관. 실내 냉방 환경에서 앉아서 감상 가능.</div>
+            <span class="activity-tag cat-history">역사 · 박물관</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">한강 야경 산책</div>
+            <div class="activity-desc">다낭 시내를 가로지르는 한강 산책로. 용 다리·사랑 자물쇠 다리 구경하며 강변 산책.</div>
+            <span class="activity-tag cat-nature">야경 산책</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">오행산 (마블산)</div>
+            <div class="activity-desc">대리석 산 속 동굴 사원과 석상들. 유료 엘리베이터 이용 시 계단 없이 올라갈 수 있어요.</div>
+            <span class="activity-tag cat-history">역사 · 자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">미케 해변</div>
+            <div class="activity-desc">깨끗하고 넓은 해변. 이른 아침 가볍게 산책하거나 해변 카페에서 음료 즐기기 좋아요.</div>
+            <span class="activity-tag cat-nature">해변</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">다낭 대성당 (닭 성당)</div>
+            <div class="activity-desc">핑크빛 외관의 프랑스 고딕 성당. 시내 중심에 있어 접근이 쉬워요.</div>
+            <span class="activity-tag cat-culture">문화</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">미꽝 · 반미 · 분짜</div>
+            <div class="activity-desc">다낭 대표 로컬 음식. 특히 미꽝(다낭식 쌀국수)은 다낭에서만 먹을 수 있어요.</div>
+            <span class="activity-tag cat-food">향토음식</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">콘 마켓</div>
+            <div class="activity-desc">다낭 최대 재래시장. 과일·건어물·공예품 쇼핑 명소. 이른 아침 방문이 쾌적해요.</div>
+            <span class="activity-tag cat-food">시장</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">한강뷰 루프탑 카페</div>
+            <div class="activity-desc">한강 뷰 루프탑 카페들이 많아요. 이석증 주의해 엘리베이터 이용 후 천천히 앉아서 즐기세요.</div>
+            <span class="activity-tag cat-cafe">카페</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 오행산 엘리베이터는 유료(약 15,000동)이지만 계단 없이 오를 수 있어요. 다낭은 10박으로 넉넉하니 호이안·후에 당일치기보다 다낭 시내 탐방 위주로 여유롭게 보내길 추천합니다.</div>
+      </div>
+    </div>
+
+    <!-- 후에 -->
+    <div class="city-section-outer">
+      <div class="city-section-header" onclick="toggleCity(this)">
+        <div class="city-section-stripe bg-hu"></div>
+        <div class="city-section-name c-hu">후에</div>
+        <div class="city-section-period">8/5 – 8/11 · 6박</div>
+        <div class="city-section-chevron">▼</div>
+      </div>
+      <div class="city-section-body">
+        <div class="activity-cats">
+          <span class="cat-pill cat-history">역사</span>
+          <span class="cat-pill cat-food">맛집</span>
+          <span class="cat-pill cat-culture">문화</span>
+          <span class="cat-pill cat-nature">자연</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <div class="activity-name">후에 왕궁 (다이노이)</div>
+            <div class="activity-desc">유네스코 세계문화유산, 응우옌 왕조의 황궁. 넓고 평탄해 천천히 걷기 좋아요. 반나절 적당.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">카이딘 황릉</div>
+            <div class="activity-desc">유럽·동양 혼합 양식의 가장 화려한 황릉. 계단이 있으나 천천히 오를 수 있고 내부가 압도적.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">민망 황릉</div>
+            <div class="activity-desc">소나무 숲과 연못이 어우러진 가장 아름다운 황릉. 정원 산책하듯 여유롭게 둘러볼 수 있어요.</div>
+            <span class="activity-tag cat-history">역사 · 자연</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">티엔무 사원</div>
+            <div class="activity-desc">향강 옆 7층 탑 사원. 강변 풍경과 어우러진 경관이 아름답고 평지 관람 위주예요.</div>
+            <span class="activity-tag cat-culture">문화</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">향강 (흐엉강) 산책</div>
+            <div class="activity-desc">후에를 가로지르는 향강 산책로. 동바 시장에서 시작해 강변을 따라 현지 생활 구경.</div>
+            <span class="activity-tag cat-nature">자연 산책</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">안딘 궁</div>
+            <div class="activity-desc">바오다이 황제가 살던 유럽 스타일 궁전. 규모가 아담해 부담 없이 둘러볼 수 있어요.</div>
+            <span class="activity-tag cat-history">역사</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">후에 황실 요리</div>
+            <div class="activity-desc">반 베오·반 남·분보후에·반 코아이. 베트남에서 가장 다채로운 향토 음식의 도시예요.</div>
+            <span class="activity-tag cat-food">향토음식</span>
+          </div>
+          <div class="activity-card">
+            <div class="activity-name">동바 시장</div>
+            <div class="activity-desc">후에 최대 전통 시장. 현지인들의 일상을 가장 가까이 볼 수 있는 곳. 이른 아침 방문 추천.</div>
+            <span class="activity-tag cat-food">시장</span>
+          </div>
+        </div>
+        <div class="city-tip">💡 후에는 베트남의 경주. 황릉 간 이동 시 그랩 택시 이용을 추천합니다. 여름 기온이 높으니 오전 관람 후 낮에는 카페나 호텔에서 쉬는 패턴이 좋아요.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TAB 3: 도시 간 이동 ── -->
+  <section id="tab-transport" class="tab-section">
+    <h2 class="section-title"><span class="section-title-num">03</span>도시 간 이동</h2>
+    <p class="section-desc">디스크·이석증을 고려한 이동 수단 안내 · 각 구간별 추천 방법 포함</p>
+
+    <div class="health-notice">
+      <strong>건강 주의사항</strong> — 슬리핑 버스는 산길 구간에서 진동이 심하고 몸이 눕는 자세가 디스크에 좋지 않을 수 있어요. 가급적 <strong>리무진 밴(좌석형)</strong> 또는 <strong>국내선 항공</strong>을 우선 고려하고, 장거리는 항공이 가장 안전합니다. 그랩 택시는 단거리 이동에 최적입니다.
+    </div>
+
+    <div class="transport-list">
+
+      <!-- 나트랑 → 달랏 -->
+      <div class="transport-item">
+        <div class="transport-header">
+          <div class="transport-route">
+            <span class="transport-city-from c-nt">나트랑</span>
+            <span class="transport-arrow">→</span>
+            <span class="transport-city-to c-dl">달랏</span>
+          </div>
+          <div class="transport-meta">
+            <span>약 140km</span>
+            <span class="transport-time">3~4시간</span>
+            <span>7/4</span>
+          </div>
+        </div>
+        <div class="transport-body">
+          <div class="transport-options">
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚐</span>리무진 밴 (숙소 픽업)</div>
+              <div class="transport-opt-detail">9~16인승 좌석형. 호텔 앞 픽업 → 달랏 호텔 드롭. 약 16,000~20,000원. 클룩·마이리얼트립 예약 가능.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚗</span>프라이빗 차량</div>
+              <div class="transport-opt-detail">가장 편안한 방법. 문 앞→문 앞 서비스. 약 60,000~130,000원. 짐 많거나 체력 아낄 때 추천.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚌</span>풍짱 슬리핑버스</div>
+              <div class="transport-opt-detail">가장 저렴 (약 10,000원). 단, 산길 구간 진동 심하고 눕는 자세라 디스크에 비추천.</div>
+            </div>
+          </div>
+          <div class="transport-rec"><strong>✓ 추천:</strong> 리무진 밴 숙소 픽업 서비스. 좌석에 앉아 이동하고 호텔 앞까지 편하게 이동할 수 있어요. 클룩에서 사전 예약하면 편리합니다.</div>
+        </div>
+      </div>
+
+      <!-- 달랏 → 퀴논 -->
+      <div class="transport-item">
+        <div class="transport-header">
+          <div class="transport-route">
+            <span class="transport-city-from c-dl">달랏</span>
+            <span class="transport-arrow">→</span>
+            <span class="transport-city-to c-qn">퀴논</span>
+          </div>
+          <div class="transport-meta">
+            <span>약 370km</span>
+            <span class="transport-time">7~8시간 / 항공 1시간</span>
+            <span>7/14</span>
+          </div>
+        </div>
+        <div class="transport-body">
+          <div class="transport-options">
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">✈️</span>국내선 항공 (강력 추천)</div>
+              <div class="transport-opt-detail">달랏(Lien Khuong) → 퀴논(Phu Cat) 직항. 비엣젯·베트남항공. 약 30,000~60,000원. 비행 1시간. 장거리 이동 피로 없음.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚌</span>버스 (장거리)</div>
+              <div class="transport-opt-detail">달랏 터미널 출발. 약 7~8시간 소요. 산길 + 장시간 이동으로 디스크에 부담이 클 수 있어 비추천.</div>
+            </div>
+          </div>
+          <div class="transport-rec"><strong>✓ 추천:</strong> 국내선 항공. 달랏-퀴논은 거리가 멀고 육로는 산길이 많아 디스크에 큰 부담. 항공으로 1시간 만에 이동하는 게 건강에도 여행 질에도 훨씬 좋습니다.</div>
+        </div>
+      </div>
+
+      <!-- 퀴논 → 호이안 -->
+      <div class="transport-item">
+        <div class="transport-header">
+          <div class="transport-route">
+            <span class="transport-city-from c-qn">퀴논</span>
+            <span class="transport-arrow">→</span>
+            <span class="transport-city-to c-ha">호이안</span>
+          </div>
+          <div class="transport-meta">
+            <span>약 200km</span>
+            <span class="transport-time">4~5시간 / 항공 경유</span>
+            <span>7/19</span>
+          </div>
+        </div>
+        <div class="transport-body">
+          <div class="transport-options">
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚗</span>프라이빗 차량</div>
+              <div class="transport-opt-detail">퀴논 호텔 → 호이안 호텔 직행. 약 4~5시간. 중간 쉬어가기 가능. 1인 여행 시 비용이 있지만 편안함.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">✈️</span>항공 (다낭 경유)</div>
+              <div class="transport-opt-detail">퀴논(Phu Cat) → 다낭 국내선 후 다낭에서 호이안 그랩 이동(45분). 짐 이동 번거롭지만 체력 절약 가능.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚌</span>리무진 버스</div>
+              <div class="transport-opt-detail">퀴논 출발 다낭행 리무진 이용 후 호이안 그랩 이동. 풍짱버스 운행. 약 4시간+45분.</div>
+            </div>
+          </div>
+          <div class="transport-rec"><strong>✓ 추천:</strong> 프라이빗 차량 또는 리무진 버스. 퀴논→호이안 직행 버스가 많지 않으므로 미리 예약하세요. 체력 여유가 있으면 프라이빗 차량으로 해안 풍경을 감상하며 이동하는 것도 좋아요.</div>
+        </div>
+      </div>
+
+      <!-- 호이안 → 다낭 -->
+      <div class="transport-item">
+        <div class="transport-header">
+          <div class="transport-route">
+            <span class="transport-city-from c-ha">호이안</span>
+            <span class="transport-arrow">→</span>
+            <span class="transport-city-to c-dn">다낭</span>
+          </div>
+          <div class="transport-meta">
+            <span>약 30km</span>
+            <span class="transport-time">45분~1시간</span>
+            <span>7/26</span>
+          </div>
+        </div>
+        <div class="transport-body">
+          <div class="transport-options">
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">📱</span>그랩 택시 (강력 추천)</div>
+              <div class="transport-opt-detail">호이안 호텔 → 다낭 호텔 직행. 약 45분. 30만~35만동(약 16,000원). 앱으로 편하게 호출.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚐</span>셔틀 밴</div>
+              <div class="transport-opt-detail">호이안~다낭 간 공용 셔틀 밴. 약 4~5달러. 타인과 합승하지만 저렴하고 편안해요.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚌</span>1번 버스</div>
+              <div class="transport-opt-detail">30분 간격 운행. 5시 30분~17시 50분. 약 9,000동(500원). 가장 저렴하나 짐 있으면 불편.</div>
+            </div>
+          </div>
+          <div class="transport-rec"><strong>✓ 추천:</strong> 그랩 택시. 가장 편하고 문 앞→문 앞 서비스. 30km 짧은 거리라 비용 부담 없이 이동 가능. 짐이 많은 경우 특히 유리합니다.</div>
+        </div>
+      </div>
+
+      <!-- 다낭 → 후에 -->
+      <div class="transport-item">
+        <div class="transport-header">
+          <div class="transport-route">
+            <span class="transport-city-from c-dn">다낭</span>
+            <span class="transport-arrow">→</span>
+            <span class="transport-city-to c-hu">후에</span>
+          </div>
+          <div class="transport-meta">
+            <span>약 100km</span>
+            <span class="transport-time">2시간 30분~3시간</span>
+            <span>8/5</span>
+          </div>
+        </div>
+        <div class="transport-body">
+          <div class="transport-options">
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚂</span>기차 (추천)</div>
+              <div class="transport-opt-detail">다낭역 → 후에역. 약 2시간 51분. $3~15. 베트남 최고 해안 경관 구간 (하이반 고개). 좌석이 안정적이고 디스크에 기차 진동 수준 양호.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">📱</span>그랩 / 프라이빗 차량</div>
+              <div class="transport-opt-detail">호텔 앞 픽업 → 후에 호텔 드롭. 약 2시간 30분. 약 30~50달러. 편안하고 중간 정차 가능.</div>
+            </div>
+            <div class="transport-opt">
+              <div class="transport-opt-name"><span class="transport-opt-icon">🚌</span>버스</div>
+              <div class="transport-opt-detail">Sinh Tourist 등 운행. 약 3시간. $4~9. 좌석형이라 비교적 편안. 터미널 이동 필요.</div>
+            </div>
+          </div>
+          <div class="transport-rec"><strong>✓ 추천:</strong> 기차 또는 프라이빗 차량. 기차는 하이반 고개를 넘는 베트남 최고의 해안 철도 구간으로 경관이 절경이에요. 다만 역 이동 필요. 편안함 우선이라면 프라이빗 차량을 추천합니다.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  베트남 중남부 종단 여행 가이드 2026 · Nha Trang · Da Lat · Quy Nhon · Hoi An · Da Nang · Hue
+</footer>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: document.querySelector('.nav').offsetTop, behavior: 'smooth' });
+  }
+
+  function toggleCity(header) {
+    var body = header.nextElementSibling;
+    var ch = header.querySelector('.city-section-chevron');
+    var open = body.classList.contains('open');
+    body.classList.toggle('open', !open);
+    ch.classList.toggle('open', !open);
+  }
+</script>
+
+</body>
+</html>
